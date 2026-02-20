@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PROTOTYPE NEXT GEN | CS HACK</title>
+    <style>
+        /* Cursor Crosshair */
+        body {
+            background-color: #0b0b0b;
+            color: #00ff00;
+            font-family: 'Courier New', monospace;
+            cursor: crosshair;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* Jiggle Effect */
+        @keyframes jiggle {
+            0% { transform: translate(0,0); }
+            25% { transform: translate(-2px, 2px); }
+            50% { transform: translate(2px, -2px); }
+            75% { transform: translate(-2px, -2px); }
+            100% { transform: translate(2px, 2px); }
+        }
+
+        .jiggle:hover {
+            animation: jiggle 0.1s infinite;
+            text-shadow: 0 0 10px #00ff00;
+        }
+
+        .login-box {
+            border: 2px solid #00ff00;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.2);
+        }
+
+        input {
+            background: #000;
+            border: 1px solid #00ff00;
+            color: #00ff00;
+            padding: 10px;
+            margin-bottom: 10px;
+            width: 250px;
+            outline: none;
+        }
+
+        button {
+            background: #00ff00;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: crosshair;
+        }
+
+        .features {
+            margin-top: 20px;
+            font-size: 0.8em;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="jiggle">PROTOTYPE NEXT GEN</h1>
+    
+    <div class="login-box">
+        <h2 class="jiggle">AUTHENTICATION</h2>
+        <input type="text" placeholder="ENTER LICENSE KEY...">
+        <br>
+        <button class="jiggle">ACTIVATE SYSTEM</button>
+        
+        <div class="features">
+            <p>> Aimbot: LEGIT / RAGE</p>
+            <p>> Visuals: ESP / CHAMS</p>
+            <p>> Status: UNDETECTED</p>
+        </div>
+    </div>
+
+</body>
+</html>
